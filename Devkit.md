@@ -48,14 +48,22 @@ Accessibility features and design patterns that work should be recorded so that 
 
 During accessibility discussions, it is always important to consider how much agency a player has when using particular accessibility features. Agency is linked to the amount of control and decision making that a player has. Reducing agency can diminish the challenge experienced by a gamer and reduce their enjoyment. The most important thing is for a game to be playable, but if a lack of agency means the gamer loses too much challenge then the game can equally lose its appeal. 
 
-### 6.1 Targeting/Aiming
+###6.1 Navigation
+
+When navigating environments, such as in open world games, there are a few examples of titles that have utilised automatic turning of the player's camera (i.e. where they are looking) to make them face the current objective. This means that if a player walks forward and presses the correct inputs, they would, in theory, reach the next point of progression and be able to complete a game's story.  Examples of this include but are not limited to The Last Of Us (Parts I and II), Marvel's Wolverine and God Of War Ragnarok.
+
+Another method that has been seen, mostly in community-made efforts is auto-walk, that being where you select a destination and the game automatically moves you throught areas (including traversal) and you hopefully arrive where you mean to.
+
+Neither of these methods are inherently incorrect, but both reduce agency significantly. Auto-walk means that the player is limited to what destinations are available and does not have, where applicable, the opportunity to attempt traversal themselves for example and the automatic camera turning variety of navigation means that players are only allowed to go to destinations that are on the "golden path". This latter aspect means that players are only locked to the content in the order it appears in, instead of having agency to skip elements on subsequent playthroughs or tackle harder challenges earlier in the game as a sighted player might do, for instance.
+
+### 6.2 Targeting/Aiming
 A common mechanic for making aiming accessible is to use a lock-on system to keep a target in the centre of your view. Other options are to have the crosshairs lock on to targets independent of the view or automatically hit any target in range if the player attacks. These increase accessibility and allow progression but remove agency and can undermine the gaming experience. 
 
 Audio aiming, as demonstrated in Sea Of Thieves and Atomfall uses audio tones to communicate to the player where an enemy is in relation to the crosshairs. This places control back in the gamer's hands and allows them to choose which opponent they want to attack. 
 
 [![A Large level is framed in crosshairs]( https://img.youtube.com/vi/U4VC5bMIimY/0.jpg)](https://youtu.be/U4VC5bMIimY)
 
-### 6.2 Minigames, puzzles and Quick Time Events
+### 6.3 Minigames, puzzles and Quick Time Events
 Minigames and Quick Time Events are not just side content. They can give players a break from the main gameplay loop and provide rewards such as contributing to achievements that can be viewed outside of the game on platforms like Steam, Xbox or PlayStation. They often present gameplay that has additional mechanisms that can be challenging to make accessible. This also applies to some in-game puzzles. 
 
 It can be tempting to skip these elements but doing so reduces the players agency as well as bypassing any part of the story that is told through them. Where possible blind and partially sighted gamers should be given the information they need to solve the puzzle, QTE or minigame in a timely manner. For a QTE this could be speech giving the button name and anything else the gamer needs to know as concisely as possible. For instance "X" is better than "press the X button" and if you need to press the button fast repeatedly "mash X" is better than "press the X button repeatedly". A quickly repeating audio tone that indicates to a player to press the button repeatedly could be combined with speech saying "X" for an even more fluid method of information delivery. Remember to use the same communication in tutorials and on-boarding so blind gamers can learn it organically.
@@ -82,15 +90,15 @@ Consoles have a rich selection of options for input and output. For output, cons
 
 ## 8	User-interface navigation
 There are three primary ways to do this:
--	By voice: Narration
--	By vision: Magnification/ Zoom
--	By touch: Haptics
+-	Through audio: Narration
+-	Through vision: Magnification/ Zoom
+-	Through touch: Haptics
 
 ### 8.1	Menu/UI Narration  
 Menu and User Interface (UI) narration, hereafter simply referred to as “narration”, is a feature that allows menu items and other elements in a game to be spoken, primarily via synthesised speech.  This means that those with no vision or who have trouble seeing the screen for whatever reason can navigate menus unaided. 
 
 #### 8.1.1	Adjustable Speech
-Narration as defined above should be adjustable in terms of its speed.  After all, just like we all read at different paces, we also all listen and comprehend at different rates.  If a player needs information quickly and can understand the speech at a much faster rate, they should be able to speed up the rate at which the narration is being spoken. Many screen reader users will listen to speech at over 300 words per minute [^1] and sometimes as fast as 500 words per minute. With the range of variability between users it’s best to offer as much granularity in speeds as is practical. Examples of games with adjustable speech rates are Diablo IV, Sea Of Thieves and any game that has screen reader compatibility on PC
+Narration as defined above should be adjustable in terms of its speed.  After all, just like we all read at different paces, we also all listen and comprehend at different rates.  If a player needs information quickly and can understand the speech at a much faster rate, they should be able to speed up the rate at which the narration is being spoken. Many screen reader users will listen to speech at over 300 words per minute [^1] and sometimes as fast as 500 words per minute. With the range of variability between users it’s best to offer as much granularity in speeds as is practical, through a numerical system of adjustment if possible (rather than just "normal, slow, fast, fastest" etc). Examples of games with adjustable speech rates are Diablo IV, Sea Of Thieves and any game that has screen reader compatibility on PC
 
 ### 8.2	DPad navigation
 Allowing players to use digital directional movement as opposed to a cursor-based system will not only allow gamers across the spectrum of sight loss to more efficiently navigate menus, maps and other elements, but also helps other gamers who have issues with cursor-based menus.
@@ -104,7 +112,7 @@ If your game requires use of a reticle for aiming then consider how to allow pla
 
 An example of an audio-based aiming system can be seen in Sea Of Thieves or Atomfall in the form of aim assist audio cues. These allow a player to line up a target in the sights of their guns and fire when the audio indicates the target is in position. 
 
-If there are multiple enemies with different characteristics (for instance a boss and henchman or different classes of attacker) communicate to the player which one has been targeted and, when using auto aiming, allow them to select a different anemy to attack. This lets the gamer play more strategically.
+If there are multiple enemies with different characteristics (for instance a boss and henchman or different classes of attacker) communicate to the player which one has been targeted and, when using auto aiming, allow them to select a different enemy to attack. This lets the gamer play more strategically. An example of audio cues to indicate the current target can be found in Marvel's Wolverine, with audio cues for differing classes of enemy (ranged, leader, basic etc).
 
 ### 8.4	Designing for Zoom  
 Zoom is a feature that takes a section of the screen and enlarges it so that it fills the whole screen. It makes images bigger which can help partially sighted people but since it is only showing part of the screen it means the rest of the screen will not be visible. It also requires a separate navigation mechanism to choose which part of the screen you want to see. You might build zoom into your game, especially if the gameplay is turn-based rather than real-time but some platforms will enable zoom even if you do not build it in itself. Zoom functions can often magnify screens up to 16 times and, in the case of specialist software, even up to 64 times. 
@@ -159,26 +167,30 @@ Flashing effects must be avoided by default and if an effect is needed then an a
 Flickering and strobe lights can be encountered within game environments and consist of rapid patterned changes of colour and from bright all white to no light being emitted. They have been used in wide range of games that are either set in a space themed horror/thriller or other light ambience in intense game locations. Flickering and strobe lights need to have options that disable the lighting effect and any epilepsy inducing light effects should be disabled on default in the game settings and only be available if enabled by the user.
 
 ### 8.10	Accessibility from the start
-From the very first onboarding elements, accessibility features such as narration should be present to allow players to set up the game as they desire, without the need for additional assistance. This includes elements such as brightness sliders or screen calibration, which normally appear before any accessibility settings are shown. As demonstrated by God Of War Ragnarök, a voiced prompt could guide the user how to enable narration functionality during set-up.
+From the very first onboarding elements, accessibility features such as narration should be present to allow players to set up the game as they desire, without the need for additional assistance. This includes elements such as brightness sliders or screen calibration, which normally appear before any accessibility settings are shown. As demonstrated by God Of War Ragnarök and Grand Theft Auto VI, a voiced prompt could guide the user how to enable narration functionality during set-up.
 
-This has been done well in The Last Of Us Parts I and II and Gears 5 in Horde and Escape modes.
+This has been done well in The Last Of Us Parts I and II, as well as Gears 5 and Gears Of War E-Day.
 
 ## 9	In-game navigation
 Games that allow players to explore at will can be hard to navigate for players who cannot see the offered paths easily (or at all). Though some games can allow players to move through the world by pressing a button and have the camera turn, there are also other ways to make this work that provide greater freedom, including use of audio cues (see below). Enabling players to roam freely in an open world while still being able to follow both main and side quests is a difficult balance and, at the time of writing this advice, one that has not been achieved to our knowledge. Players will need to be able to select which quest to pursue and the game will need to communicate path markers and quest items appropriately, including ‘hidden’ or discoverable items where the player must find the location themselves. Maps should be made as accessible as possible using contrast, magnification and potentially simplification or colour coding. If a map window tells you information about that region such as which quests and quest objects are available in that region, then this should be read out. 
 
+Note: Could we mention mods here like Witcher 3 Access or Diablo 4 Assist, as both (in spite of other flaws they may have) are great examples of the above concept.
+
 ### 9.1	Audio cues
-Audio cues are a key part of gaming with sight loss. They are both the medium in which information is delivered and that the game is experienced and understood. Audio cues should be clear and distinct but should also fit within the game’s universe so as not to break immersion. You don’t always have to use accessibility specific cues either, for instance an enemy’s attack audio could give enough of an audio cue to parry it in an action setting without being able to see it coming and without needing an extra accessibility cue, as can be seen in God Of War 2018 and Star Wars Jedi Survivor.
+Audio cues are a key part of gaming with sight loss. They are both the medium in which information is delivered and that the game is experienced in and understood. Audio cues should be clear and distinct but should also fit within the game’s universe so as not to break immersion. You don’t always have to use accessibility specific cues either, for instance an enemy’s attack audio could give enough of an audio cue to parry it in an action setting without being able to see it coming and without needing an extra accessibility cue, as can be seen in God Of War 2018 and Star Wars Jedi Survivor.
 
 Making it clear when a player can do things like jump or traverse or when a status change such as when they are low on health can vastly improve the level of agency a player has and reduce the need for sighted assistance. An accessible mechanism for interrogating status, such as health or ammo, may also benefit gamers.   This should be player triggered and should speak out any important status elements and/or show them with high contrast or magnification. The game may or may not pause on this screen to enable a player to read through or listen to their status without dying. 
 
-Audio cues can also be used for navigation as an alternative to having the camera turn to point the player at the next objective. This gives a greater feeling of space and freedom to the player rather than complete linearity. Examples of this can be seen in Gears 5’s Navigation Ping: Escape Mode feature, which also includes high contrast visual elements to let even more people take advantage of the trail it leaves to lead players through areas.
+Audio cues can also be used for navigation as an alternative to having the camera turn to point the player at the next objective. This gives a greater feeling of space and freedom to the player rather than complete linearity. Examples of this can be seen in Gears 5’s Navigation Ping: Escape Mode feature, which also includes high contrast visual elements to let even more people take advantage of the trail it leaves to lead players through areas. This design also returned in Gears Of War E-Day, expanding to be available in campaign too.  (do we want to mention Gears E-Day navigation given it's not 100% reliable?)
 
 [![The inventor looks towards three button on the wall in a dimly lit room](https://img.youtube.com/vi/0cQBMGQA0z8/0.jpg)]( https://youtu.be/0cQBMGQA0z8)
 
 ### 9.2	Audio description
-Audio description is a medium that’s long been present in film, TV and theatre, but has only recently become recognised as a core part of the gaming space as of 2020. Though trailers from companies like Ubisoft, Activision Blizzard and Sony Santa Monica are examples of where this has been applied with reference to trailers, audio description in gaming is still rare with notable exeptions being The Last Of Us Part I for cinematics and Stories Of Blossom having audio description integrated throughout.
+Audio description is a medium that’s long been present in film, TV and theatre, but has only recently become recognised as a core part of the gaming space as of 2020. Though trailers from companies like Ubisoft, Activision Blizzard and Sony Santa Monica are examples of where this has been applied with reference to trailers, audio description in gaming is still rare with notable initial exceptions being The Last Of Us Part I for cinematics and Stories Of Blossom having audio description integrated throughout.
 
-Implementing these to relay descriptions of character actions, gestures or sequences allows players to understand your story where otherwise they will miss key details or plot points.
+Games like Grand Theft Auto VI, Marvel's Wolverine and Spider-Man 2, as well as Mortal kombat 1 implemented this secondary track to great effect and there is even research looking at the possibilities of audio description during gameplay.
+
+Implementing AD to relay descriptions of character actions, gestures or sequences allows players to understand your story where otherwise they will miss key details or plot points.
 
 [![The inventor looks to the right while captions say “Another tunnel, but finally one that leads up”]( https://img.youtube.com/vi/ gyXNnBhgNSI /0.jpg)]( https://youtu.be/gyXNnBhgNSI)
 
@@ -193,10 +205,14 @@ Used not just for immersion but for information relay (how much health you have,
 ### 9.5	Cooperative play
 The aim of making a game accessible should be to enable a blind and partially sighted person to play it completely independently. The main aim, however, is to enable a blind and partially sighted player to enjoy the game and allowing cooperative play can do this. This could be where different members of a team take on different tasks such as in Sea of Thieves or where two players could control the same character with a sighted player handling the tasks that require vision such as through the co-pilot system built into Horizon Forbidden West. 
 
+Do note however, that sighted assistance is seen as "a luxury" by some and is not available to everyone, as well as the fact that the need for sighted assistance removes agency.
+
 ### 9.6	Cross Platform Design 
 There are accessibility considerations to keep in mind when designing a game to be released on several platforms. This is particularly important when implementing narration into a game. If one platform is involved, a common strategy is to use a system level output mechanism like Microsoft Speech API (MS SAPI) on Windows, which is a built-in component of the operating system.  However, if available, directly hooking into screen readers (such as on Windows) allows for greater flexibility on the part of the player as their preferred rates of speech, verbosity settings etc could be used or acknowledged by the system as the default.   
  
 If you are working with several platforms the system level screen reader requirements can differ and it may not be possible to implement narration across the different platforms with a singular solution.  This means that instead of using the platform to provide the text to speech, the designer would have to provide the narration. Using speech synthesis or pre-recorded narration would ensure that the narration would work on any platform. Solutions like Read Speaker’s plug in or in development implementations from engines like Unity or Unreal may be viable alternatives but should be user tested during development to avoid any missing narration or customisability issues being left unchecked until release. 
+
+(Unity Accessibility manual should be mentioned here, if not in its own resources section along with other useful points of reference).
 
 ## Case study: Puzzle games
 When deciding what to speak to the user or what to highlight through the accessibility API’s of Android and iOS it is important to think about what information a user needs and prioritise the information they want to hear first. 
