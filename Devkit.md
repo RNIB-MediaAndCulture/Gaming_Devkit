@@ -621,6 +621,37 @@ This is information that is presented to the user as part of the game but outsid
 
 [^1]: [https://webaim.org/techniques/screenreader/ ](https://webaim.org/techniques/screenreader/ )
 
+###Genres And Examples
+
+Though we can't hope to cover every single game in existence, including those that release with accessibility, here are a few examples of genres or mechanics that have been made accessible, alongside the games or projects that you as a developer can look at as a starting point for making your own versions of them accessible.
+
+####Rhythm Games
+Rhythm Doctor
+
+Sequence Storm
+
+Bits And Bops
+
+YARG Access (YARG stands for Yet Another Rhythm Game)
+
+####Open World/RPG
+The Witcher 3 Access
+
+Diablo 2 Resurrected Access
+
+Diablo IV Assist
+
+####Audio Aim
+Sea Of Thieves
+
+Atomfall
+
+####Fighting Games
+Mortal kombat 1
+
+Skullgirls Second Encore
+
+Street Fighter 6 Access
 
 ### Authors (RNIB)
 - Ben Breen 
